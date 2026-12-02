@@ -17,3 +17,11 @@ Reusable skills for AI agents and coding assistants, independent of any single p
 - [visual-iterate](visual-iterate/SKILL.md): Improve static visuals through evidence-based critique, targeted revisions, and before/after re-evaluation.
 
 See the [Visual Skills guide](docs/visual-skills.md) for routing and usage, and [evaluation cases](evals/visual-skills/README.md) for behavioral acceptance checks.
+
+## Design Taste (v0.2 research prototype)
+
+- [design-direction](design-direction/SKILL.md): Establish a context-grounded visual direction for product UI.
+- [design-critique](design-critique/SKILL.md): Review rendered UI against evidence and contextual design rules.
+- [design-refine](design-refine/SKILL.md): Make targeted improvements and verify before/after renders.
+
+See the [research package](docs/design-taste/README.md), [research report](docs/design-taste/RESEARCH.md), and [benchmark protocol](docs/design-taste/benchmarks/PROTOCOL.md). Experimental; the browser smoke test is not a comparative aesthetic benchmark.

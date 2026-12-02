@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "A": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+    "I": "https://github.com/pbakaus/impeccable/blob/main/skill/reference/critique.md",
+    "IO": "https://github.com/pbakaus/impeccable/blob/main/skill/reference/operate.md",
+    "IN": "https://github.com/pbakaus/impeccable/blob/main/skill/reference/new-work.md",
+    "H": "https://github.com/Nutlope/hallmark/blob/main/skills/hallmark/references/gates.md",
+    "O": "https://github.com/JimLiu/open-artifact/blob/main/artifact-types/design/reference/craft.md",
+    "OD": "https://github.com/JimLiu/open-artifact/blob/main/artifact-types/data/reference/design-defaults.md",
+    "OS": "https://github.com/JimLiu/open-artifact/blob/main/artifact-types/design/reference/design-systems.md",
+    "T": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
+    "P": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/src/ui-ux-pro-max/templates/base/skill-content.md",
+    "E": "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md",
+    "U": "https://github.com/ibelick/ui-skills/blob/main/skills/baseline-ui/SKILL.md",
+    "V": "https://github.com/vercel-labs/web-interface-guidelines",
+    "G": "https://github.com/google-labs-code/design.md",
+    "W": "https://www.w3.org/TR/WCAG22/"
+  },
+  "rules": [
+    {
+      "id": "C01",
+      "dimension": "context",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Ground the look in the product, audience and primary task",
+      "verification": "Read brief and identify first task; state rationale",
+      "source_ids": [
+        "A",
+        "IN",
+        "O",
+        "P"
+      ]
+    },
+    {
+      "id": "C02",
+      "dimension": "context",
+      "strength": "default",
+      "scope": "new identity",
+      "principle": "Explore genuinely different directions before committing",
+      "verification": "Compare two or more compositions; do not force variants for minor edits",
+      "source_ids": [
+        "O",
+        "IN"
+      ]
+    },
+    {
+      "id": "C03",
+      "dimension": "context",
+      "strength": "contract",
+      "scope": "existing product",
+      "principle": "Reuse actual tokens and components; preserve authorized brand",
+      "verification": "Check component imports and token diff; obtain approval for identity changes",
+      "source_ids": [
+        "OS",
+        "G"
+      ]
+    },
+    {
+      "id": "C04",
+      "dimension": "content",
+      "strength": "floor",
+      "scope": "all",
+      "principle": "Do not fabricate facts, testimonials or business metrics; label synthetic data",
+      "verification": "Compare content to supplied sources",
+      "source_ids": [
+        "O",
+        "IN",
+        "T"
+      ]
+    },
+    {
+      "id": "C05",
+      "dimension": "content",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Use structure and copy to communicate real meaning",
+      "verification": "Remove unsupported labels, decoration and redundant introductions",
+      "source_ids": [
+        "A",
+        "O"
+      ]
+    },
+    {
+      "id": "C06",
+      "dimension": "hierarchy",
+      "strength": "judgment",
+      "scope": "all",
+      "principle": "Make focal order match the user task",
+      "verification": "Identify first three focal points; compare with task hierarchy",
+      "source_ids": [
+        "A",
+        "I",
+        "O"
+      ]
+    },
+    {
+      "id": "C07",
+      "dimension": "composition",
+      "strength": "judgment",
+      "scope": "all",
+      "principle": "Use spacing and alignment to communicate grouping",
+      "verification": "Inspect group boundaries and rhythm at target width",
+      "source_ids": [
+        "O",
+        "U"
+      ]
+    },
+    {
+      "id": "C08",
+      "dimension": "composition",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Use containers only when they support grouping, interaction or comparison",
+      "verification": "Explain each visual boundary; simplify nested panels when unnecessary",
+      "source_ids": [
+        "A",
+        "O",
+        "H"
+      ]
+    },
+    {
+      "id": "C09",
+      "dimension": "typography",
+      "strength": "default",
+      "scope": "reading or marketing",
+      "principle": "Choose deliberate type scale and manageable line lengths",
+      "verification": "Inspect long prose at target width; Latin defaults do not apply mechanically to CJK",
+      "source_ids": [
+        "A",
+        "H"
+      ]
+    },
+    {
+      "id": "C10",
+      "dimension": "typography",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Limit type families and assign each a role",
+      "verification": "Inspect actual fonts and roles; honor existing brand",
+      "source_ids": [
+        "A",
+        "O",
+        "H"
+      ]
+    },
+    {
+      "id": "C11",
+      "dimension": "color",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Make palette intentional and preserve semantic color roles",
+      "verification": "Inspect foreground/background pairings and accent purpose",
+      "source_ids": [
+        "O",
+        "IN",
+        "G"
+      ]
+    },
+    {
+      "id": "C12",
+      "dimension": "color",
+      "strength": "heuristic",
+      "scope": "new identity",
+      "principle": "Investigate formulaic gradients, glowing ornaments and stock palettes",
+      "verification": "Treat as suspicion; accept when brief or brand establishes a purpose",
+      "source_ids": [
+        "H",
+        "A",
+        "IN"
+      ]
+    },
+    {
+      "id": "C13",
+      "dimension": "color",
+      "strength": "floor",
+      "scope": "web text",
+      "principle": "Meet applicable WCAG AA contrast for text",
+      "verification": "Measure applicable text/background pairs; gradients and images need manual review",
+      "source_ids": [
+        "W",
+        "V",
+        "G"
+      ]
+    },
+    {
+      "id": "C14",
+      "dimension": "accessibility",
+      "strength": "floor",
+      "scope": "interactive",
+      "principle": "Make controls accessible by name and keyboard",
+      "verification": "Inspect accessibility tree, tab order, visible focus, activation",
+      "source_ids": [
+        "V",
+        "W"
+      ]
+    },
+    {
+      "id": "C15",
+      "dimension": "accessibility",
+      "strength": "floor",
+      "scope": "status",
+      "principle": "Do not communicate critical state exclusively with color",
+      "verification": "Verify text/icon accessible meaning independent of color",
+      "source_ids": [
+        "V",
+        "W"
+      ]
+    },
+    {
+      "id": "C16",
+      "dimension": "layout",
+      "strength": "floor",
+      "scope": "responsive web",
+      "principle": "Do not lose content or actions through unintended overflow",
+      "verification": "Render agreed widths; exempt legitimate locally scrollable content",
+      "source_ids": [
+        "T",
+        "OD",
+        "V"
+      ]
+    },
+    {
+      "id": "C17",
+      "dimension": "interaction",
+      "strength": "default",
+      "scope": "interactive",
+      "principle": "Cover empty, loading, failure and dense states",
+      "verification": "Exercise actual state transitions; preserve layout stability",
+      "source_ids": [
+        "V",
+        "OD"
+      ]
+    },
+    {
+      "id": "C18",
+      "dimension": "motion",
+      "strength": "default",
+      "scope": "interactive",
+      "principle": "Use motion to convey causality, avoid gratuitous movement",
+      "verification": "Check trigger and effect, reduced-motion setting and interaction responsiveness",
+      "source_ids": [
+        "A",
+        "E",
+        "OD"
+      ]
+    },
+    {
+      "id": "C19",
+      "dimension": "motion",
+      "strength": "heuristic",
+      "scope": "interactive",
+      "principle": "Prefer subtle interruptible feedback and anchored transitions",
+      "verification": "Inspect motion behavior; allow intentional exceptions",
+      "source_ids": [
+        "E"
+      ]
+    },
+    {
+      "id": "C20",
+      "dimension": "motion",
+      "strength": "heuristic",
+      "scope": "interactive",
+      "principle": "Avoid broad transition properties and excessive latency",
+      "verification": "Inspect CSS and measure interaction; duration depends on component",
+      "source_ids": [
+        "E",
+        "U"
+      ]
+    },
+    {
+      "id": "C21",
+      "dimension": "domain",
+      "strength": "judgment",
+      "scope": "operate",
+      "principle": "Optimize scanability, predictability and work throughput",
+      "verification": "Walk primary workflow, compare dense and sparse cases",
+      "source_ids": [
+        "IO",
+        "I"
+      ]
+    },
+    {
+      "id": "C22",
+      "dimension": "domain",
+      "strength": "judgment",
+      "scope": "marketing",
+      "principle": "Lead with a specific product proposition and credible proof",
+      "verification": "Review first screen and main conversion path; no generic claims",
+      "source_ids": [
+        "A",
+        "T",
+        "IN"
+      ]
+    },
+    {
+      "id": "C23",
+      "dimension": "domain",
+      "strength": "floor",
+      "scope": "data",
+      "principle": "Preserve data meaning, units, status and provenance",
+      "verification": "Compare visual values with source; label stale or sample data",
+      "source_ids": [
+        "OD",
+        "O"
+      ]
+    },
+    {
+      "id": "C24",
+      "dimension": "domain",
+      "strength": "default",
+      "scope": "data",
+      "principle": "Make charts and tables fit actual labels, numbers and viewport",
+      "verification": "Test long labels and narrow views; use local scroll if needed",
+      "source_ids": [
+        "OD",
+        "V"
+      ]
+    },
+    {
+      "id": "C25",
+      "dimension": "domain",
+      "strength": "default",
+      "scope": "mobile",
+      "principle": "Adapt to platform conventions and input modality",
+      "verification": "Verify real touch, keyboard, safe area where relevant",
+      "source_ids": [
+        "P",
+        "V"
+      ]
+    },
+    {
+      "id": "C26",
+      "dimension": "workflow",
+      "strength": "contract",
+      "scope": "revision",
+      "principle": "Preserve scope and existing unrelated decisions",
+      "verification": "Compare changed files and before/after screenshots",
+      "source_ids": [
+        "O",
+        "OS"
+      ]
+    },
+    {
+      "id": "C27",
+      "dimension": "workflow",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Collect render evidence at reproducible states and widths",
+      "verification": "Record route, fixture, viewport, theme; mark unverified if unavailable",
+      "source_ids": [
+        "T",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": "C28",
+      "dimension": "workflow",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Separate deterministic lint from contextual critique",
+      "verification": "Track findings with evidence, severity and repair; do not score unknowns",
+      "source_ids": [
+        "I",
+        "H"
+      ]
+    },
+    {
+      "id": "C29",
+      "dimension": "workflow",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Record reasoned exceptions to heuristic rules",
+      "verification": "Store rule ID, evidence, scope and reason; never waive accessibility floors",
+      "source_ids": [
+        "H",
+        "T"
+      ]
+    },
+    {
+      "id": "C30",
+      "dimension": "knowledge",
+      "strength": "default",
+      "scope": "all",
+      "principle": "Retrieve design guidance by outcome and domain before stack",
+      "verification": "Validate relevance; use narrower query or mark no match",
+      "source_ids": [
+        "P"
+      ]
+    },
+    {
+      "id": "C31",
+      "dimension": "knowledge",
+      "strength": "contract",
+      "scope": "existing product",
+      "principle": "Persist explicit project decisions in a design contract",
+      "verification": "Compare token changes; document rationale; no invented token taxonomy",
+      "source_ids": [
+        "G",
+        "OS"
+      ]
+    },
+    {
+      "id": "C32",
+      "dimension": "workflow",
+      "strength": "judgment",
+      "scope": "all",
+      "principle": "Review design independently from its generator when possible",
+      "verification": "Blind evaluation and task-based review; report disagreement",
+      "source_ids": [
+        "I",
+        "H"
+      ]
+    }
+  ]
+}
