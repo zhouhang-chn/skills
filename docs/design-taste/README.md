@@ -5,3 +5,7 @@ Read RESEARCH.md, then knowledge/rules.json and knowledge/conflicts.md. Includes
 Run the pilot with Python + Playwright + Chromium installed: `python tools/browser_pilot.py` (set `CHROMIUM_PATH` if needed). Its results are written to `benchmarks/pilot-results.json`. This is not a general-purpose linter or comparative evaluation.
 
 Proposed comparative benchmark: benchmarks/PROTOCOL.md. The prototype is not production-ready and its visual-quality benefit has not been demonstrated. Original v0.1 supplementary rule details remain in ../../design-critique/references/rules.md; normalized research rules govern conflicts. Canonical knowledge is in knowledge/; copied references in each skill must be kept synchronized.
+
+## v0.3 — Visual Case Library and Benchmark Lab
+
+See [LAB.md](LAB.md) for the eight paired visual cases, twelve runnable benchmark scenarios, rendering and blinded-review workflow, and actual starter smoke-test results. Comparative model runs and human ratings are still pending. Generate the annotated gallery locally with `python tools/lab.py library /tmp/taste-gallery`.

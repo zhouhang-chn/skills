@@ -1,0 +1,150 @@
+{
+  "browser": "144.0.7559.96",
+  "captures": [
+    {
+      "case": "V01",
+      "variant": "A",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V01",
+      "variant": "B",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V02",
+      "variant": "A",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V02",
+      "variant": "B",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V03",
+      "variant": "A",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V03",
+      "variant": "B",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V04",
+      "variant": "A",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V04",
+      "variant": "B",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V05",
+      "variant": "A",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V05",
+      "variant": "B",
+      "viewport": [
+        1280,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V06",
+      "variant": "A",
+      "viewport": [
+        390,
+        844
+      ],
+      "root_overflow": true
+    },
+    {
+      "case": "V06",
+      "variant": "B",
+      "viewport": [
+        390,
+        844
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V07",
+      "variant": "A",
+      "viewport": [
+        820,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V07",
+      "variant": "B",
+      "viewport": [
+        820,
+        800
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V08",
+      "variant": "A",
+      "viewport": [
+        390,
+        844
+      ],
+      "root_overflow": false
+    },
+    {
+      "case": "V08",
+      "variant": "B",
+      "viewport": [
+        390,
+        844
+      ],
+      "root_overflow": false
+    }
+  ],
+  "status": "rendered_not_preference_validated"
+}
