@@ -15,6 +15,7 @@ Investigate whether contextual design knowledge, reference-grounded judgment and
 | v0.3 lab | [Visual Case Library & Benchmark](LAB.md), 8 authored A/B pairs, 12 benchmark scenarios, preparation/capture/blinding/scoring scripts | 16/16 teaching renders; 24/24 unchanged starter renders; 20 interaction proxies and 4 data-text checks passed; 3 protocol tests passed; 0/90 comparative runs |
 | v0.3 references | [Qiaomu implementation review](REFERENCE-RESEARCH.md), 11 text-reviewed reference candidates + 2 discovery sources, bilingual tag search | 15/15 authored ranking smoke cases; Node CLI not independently executed in that pilot; no visual verification of real cases; 0/36 reference-ablation runs |
 | Landscape expansion | [Design Intelligence landscape](LANDSCAPE.md), subsystem comparators, candidate card model and reasoning approach | Public documentation review; new projects not run; no code changes in this stage |
+| Design intelligence vision | [Concept note](DESIGN-INTELLIGENCE.md), eight research directions, nine experimental hypotheses and four research phases | Proposed conceptual architecture only; no new implementation or experiments |
 
 The 90-run comparison and 36-run retrieval ablation are plans, not observations. The public confirmation split is not a sealed holdout. No independent human preference results yet. Existing installed skill behavior is unchanged by the v0.3 research branch.
 
