@@ -9,3 +9,7 @@ Proposed comparative benchmark: benchmarks/PROTOCOL.md. The prototype is not pro
 ## v0.3 — Visual Case Library and Benchmark Lab
 
 See [LAB.md](LAB.md) for the eight paired visual cases, twelve runnable benchmark scenarios, rendering and blinded-review workflow, and actual starter smoke-test results. Comparative model runs and human ratings are still pending. Generate the annotated gallery locally with `python tools/lab.py library /tmp/taste-gallery`.
+
+## Real-world reference research
+
+See [REFERENCE-RESEARCH.md](REFERENCE-RESEARCH.md) for Qiaomu UI Learn analysis, the link-only reference seed, bilingual retrieval smoke test and proposed reference-context ablation. Text review is not visual validation.
