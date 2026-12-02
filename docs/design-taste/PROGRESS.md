@@ -6,6 +6,10 @@ Last updated: 2026-12-02.
 
 Investigate whether contextual design knowledge, reference-grounded judgment and an evidence-based refinement loop improve coding agents' UI output. Design Intelligence System is a possible longer-term direction; do not infer that a hosted service, plugin or new repository has been approved.
 
+## Current operating direction
+
+Practice first: operate a minimal workflow using existing tools and human or authorized computer-use handoffs. **databricks-agent is the selected first pilot.** See [PRACTICE-FIRST.md](PRACTICE-FIRST.md) for the delivery/learning loops, confidentiality boundary, candidate tools and pilot acceptance. No concrete UI task has been selected or implemented. Productize only when repeated evidence justifies it.
+
 ## Research history and evidence
 
 | Stage | Delivered | Evidence / remaining gap |
@@ -21,8 +25,11 @@ The 90-run comparison and 36-run retrieval ablation are plans, not observations.
 
 ## Research backlog (proposed sequence, not committed milestones)
 
+The immediate practical step is the databricks-agent pilot (R0); controlled benchmark and upstream research remain independent workstreams.
+
 | Workstream | Priority and question | Concrete evidence / exit condition |
 |---|---|---|
+| R0 — Practice-first pilot | P0: Can a minimal human-operated toolchain deliver a useful real UI change? | Scope one task from the actual application, follow the project design system and delivery gates, capture matched evidence and human feedback, distill a reviewed learning record; no unauthorized external transfer |
 | R1 — Benchmark execution | P0: Can we measure the current three skills before adding complexity? | Freeze model/host/effort, upstream skill commits, budgets and input fixtures; establish coding-agent adapter or repeatable local run procedure; complete a matched screening block; capture failures, actual telemetry and blinded judgments; do not score unexecuted runs |
 | R2 — Inspo | P0: Can an existing system supply references rather than building our own scraper and index? | Pin repository; trace collection, capture, extraction, index and retrieval; run a small rights-safe sample or document blocker; record schema, costs, provenance, limits and recommendation quality |
 | R3 — Design Scope / Design DNA | P1: What is the minimal useful case schema? | Compare observed schemas and extraction implementations; inspect a small sample of actual render/state evidence; distinguish measured from inferred attributes; propose a backward-compatible card migration only if needed |

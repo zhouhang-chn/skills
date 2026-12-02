@@ -19,3 +19,4 @@ See [REFERENCE-RESEARCH.md](REFERENCE-RESEARCH.md) for Qiaomu UI Learn analysis,
 - [Research status and next gates](PROGRESS.md): implemented assets, actual validation, open questions and proposed research backlog.
 - [Design Intelligence landscape](LANDSCAPE.md): expanded comparators beyond Qiaomu, candidate architecture and evaluation/learning research. Documentation review only; no new integration or measured model improvement.
 - [Design Intelligence System vision](DESIGN-INTELLIGENCE.md): eight research directions, conceptual architecture, nine testable hypotheses and evidence-gated research phases. A concept note, not a new implementation commitment.
+- [Practice-first operating model and pilot](PRACTICE-FIRST.md): human/computer-use toolchain, two learning loops, databricks-agent as first pilot, and evidence-driven productization gates.

@@ -10,6 +10,10 @@ Start with web UI and coding-agent design tasks. Broader artifact types, a stand
 
 A useful system should improve task fit and aesthetic quality while preserving integrity, functionality, accessibility, brand constraints and reasonable execution costs. It must distinguish verified facts from interpretations and subjective preferences. Complexity is justified only by measured incremental value.
 
+## Practice-first route to the vision
+
+The agreed starting point is a human-operated workflow using existing products, assisted by authorized computer use where practical. The first pilot is databricks-agent. Real delivery and a separate learning loop provide the basis for incremental skill improvements and selective automation. See [PRACTICE-FIRST.md](PRACTICE-FIRST.md). The conceptual architecture below is a research horizon, not a platform to build before practice.
+
 ## 2. Conceptual architecture
 
 ```text
