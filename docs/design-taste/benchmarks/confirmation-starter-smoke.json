@@ -1,0 +1,126 @@
+{
+  "browser": "144.0.7559.96",
+  "checks": "narrow fixture proxies; not full accessibility or correctness",
+  "results": [
+    {
+      "case": "M3",
+      "arm": "A",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "M3",
+      "arm": "F",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "O3",
+      "arm": "A",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "O3",
+      "arm": "F",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "O4",
+      "arm": "A",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "O4",
+      "arm": "F",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "D2",
+      "arm": "A",
+      "changed": false,
+      "overflow": true,
+      "desktop_overflow": false,
+      "action_proxy": null,
+      "data_text_proxy": true,
+      "page_errors": []
+    },
+    {
+      "case": "D2",
+      "arm": "F",
+      "changed": false,
+      "overflow": true,
+      "desktop_overflow": false,
+      "action_proxy": null,
+      "data_text_proxy": true,
+      "page_errors": []
+    },
+    {
+      "case": "L2",
+      "arm": "A",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "L2",
+      "arm": "F",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "R1",
+      "arm": "A",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    },
+    {
+      "case": "R1",
+      "arm": "F",
+      "changed": false,
+      "overflow": false,
+      "desktop_overflow": null,
+      "action_proxy": true,
+      "data_text_proxy": null,
+      "page_errors": []
+    }
+  ]
+}

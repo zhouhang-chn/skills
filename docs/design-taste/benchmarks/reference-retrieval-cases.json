@@ -1,0 +1,134 @@
+[
+  {
+    "id": "Q01",
+    "query": "sidebar density",
+    "surface": "operate",
+    "relevant": [
+      "RW01",
+      "RW02"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q02",
+    "query": "导航 层级",
+    "surface": "operate",
+    "relevant": [
+      "RW01",
+      "RW02"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q03",
+    "query": "brand gradient",
+    "surface": "marketing",
+    "relevant": [
+      "RW03"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q04",
+    "query": "learning path",
+    "surface": "learning",
+    "relevant": [
+      "RW04"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q05",
+    "query": "插画 注意力",
+    "surface": "learning",
+    "relevant": [
+      "RW05"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q06",
+    "query": "form validation",
+    "surface": "mobile",
+    "relevant": [
+      "RW06"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q07",
+    "query": "表格 筛选",
+    "surface": "data",
+    "relevant": [
+      "RW07"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q08",
+    "query": "permission empty",
+    "surface": "operate",
+    "relevant": [
+      "RW08"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q09",
+    "query": "阅读 行长",
+    "surface": "reading",
+    "relevant": [
+      "RW09"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q10",
+    "query": "菜单 键盘",
+    "surface": "operate",
+    "relevant": [
+      "RW10"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q11",
+    "query": "dashboard chart",
+    "surface": "data",
+    "relevant": [
+      "RW11"
+    ],
+    "include_discovery": false
+  },
+  {
+    "id": "Q12",
+    "query": "gallery inspiration",
+    "surface": "any",
+    "relevant": [
+      "RW12",
+      "RW13"
+    ],
+    "include_discovery": true
+  },
+  {
+    "id": "Q13",
+    "query": "gradient",
+    "surface": "operate",
+    "relevant": [],
+    "include_discovery": false
+  },
+  {
+    "id": "Q14",
+    "query": "quantum lattice",
+    "surface": "any",
+    "relevant": [],
+    "include_discovery": false
+  },
+  {
+    "id": "Q15",
+    "query": "",
+    "surface": "any",
+    "relevant": [],
+    "include_discovery": false
+  }
+]
