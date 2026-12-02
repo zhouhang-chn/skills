@@ -1,0 +1,114 @@
+{
+  "type": "synthetic browser smoke test (not a comparison of design skills)",
+  "browser": "144.0.7559.96",
+  "viewport": [
+    390,
+    844
+  ],
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "id": "text_pass",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "id": "text_fail",
+      "expected": [
+        "C13"
+      ],
+      "actual": [
+        "C13"
+      ],
+      "match": true
+    },
+    {
+      "id": "dark_pass",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "id": "dark_fail",
+      "expected": [
+        "C13"
+      ],
+      "actual": [
+        "C13"
+      ],
+      "match": true
+    },
+    {
+      "id": "button_pass",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "id": "button_fail",
+      "expected": [
+        "C14"
+      ],
+      "actual": [
+        "C14"
+      ],
+      "match": true
+    },
+    {
+      "id": "button_aria",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "id": "button_labelledby",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "id": "overflow_fail",
+      "expected": [
+        "C16"
+      ],
+      "actual": [
+        "C16"
+      ],
+      "match": true
+    },
+    {
+      "id": "responsive_pass",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "id": "local_scroll_pass",
+      "expected": [],
+      "actual": [],
+      "match": true
+    },
+    {
+      "id": "multiple_fail",
+      "expected": [
+        "C13",
+        "C14",
+        "C16"
+      ],
+      "actual": [
+        "C13",
+        "C14",
+        "C16"
+      ],
+      "match": true
+    }
+  ],
+  "limitations": [
+    "C13: only 16px paragraph text with explicit opaque RGB foreground and background; no inheritance/compositing/large text.",
+    "C14: simplified button-name proxy, not full accessible name computation or keyboard test.",
+    "C16: root horizontal overflow only; cannot infer intentional scroll or clipped descendants.",
+    "Fixtures hand-selected and not held out; no model-generated UI, preference or competitor performance measurement."
+  ]
+}
