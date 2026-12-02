@@ -13,3 +13,8 @@ See [LAB.md](LAB.md) for the eight paired visual cases, twelve runnable benchmar
 ## Real-world reference research
 
 See [REFERENCE-RESEARCH.md](REFERENCE-RESEARCH.md) for Qiaomu UI Learn analysis, the link-only reference seed, bilingual retrieval smoke test and proposed reference-context ablation. Text review is not visual validation.
+
+## Research landscape and progress
+
+- [Research status and next gates](PROGRESS.md): implemented assets, actual validation, open questions and proposed research backlog.
+- [Design Intelligence landscape](LANDSCAPE.md): expanded comparators beyond Qiaomu, candidate architecture and evaluation/learning research. Documentation review only; no new integration or measured model improvement.
